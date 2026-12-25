@@ -8,7 +8,7 @@ export default function Contact() {
   const send = (e) => {
     e.preventDefault();
     setStatus("sending");
-    emailjs.sendForm("service_88gs2tw", "template_oyl706p", form.current, "tEjukKSoKzRFAbne1")
+    emailjs.sendForm("service_dj3jm7d", "template_oyl706p", form.current, "tEjukKSoKzRFAbne1")
       .then(() => { setStatus("sent"); form.current.reset(); })
       .catch(() => setStatus("error"));
   };
